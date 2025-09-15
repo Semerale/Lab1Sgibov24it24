@@ -1,0 +1,12 @@
+﻿Console.WriteLine("Введите первое число: ");
+double a = Convert.ToDouble(Console.ReadLine());
+Console.WriteLine("Введите второе число: ");
+double b = Convert.ToDouble(Console.ReadLine());
+Console.WriteLine("Введите третье число: ");
+double c = Convert.ToDouble(Console.ReadLine());
+double a1 = a * 2;
+double b1 = b - 3;
+double c1 = Math.Pow(c, 2);
+Console.WriteLine("Итог: ");
+double sum = a1 + b1 + c1;
+Console.WriteLine(sum);
